@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- header -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><img src="./img/logo_mo.png" alt="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#">ABOUT SPC</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">HISTORY</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">BRAND</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">SPC NOW</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">COMPLIANCE</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">ESG</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">SUPPORT</a>
+            </li>
+          </ul>
+
+          <ul class="d-flex justify-content-between">
+            <li><a href="#" class="text-decoration: none;">CAREERS</a></li>
+            <li>
+              <a href="#"><img src="./img/icon_global.png" alt="global" /></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- /header -->
+
+    <!-- visual -->
+    <swiper-container class="mySwiper container " pagination="true" pagination-clickable="true" space-between="30" effect="fade"
+    navigation="true">
+    <swiper-slide>
+      <img src="./img/b_g.png" alt="이미지">
+    </swiper-slide>
+    <swiper-slide>
+      <img src="./img/b_g2.jpg" alt="이미지2">
+    </swiper-slide>
+    <swiper-slide>
+      <img src="./img/b_g3.jpg" alt="이미지3">
+    </swiper-slide>
+    <swiper-slide>
+      <img src="./img/b_g4.jpg" alt="이미지4">
+    </swiper-slide>
+  </swiper-container>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
